@@ -1,0 +1,219 @@
+/* ---------- Custom properties (light) ---------- */
+:root {
+	--color-bg: #fafafa;
+	--color-fg: #1a1a1a;
+	--color-muted: #555;
+	--color-accent: #0a6e6e;
+	--color-rule: #d8d8d8;
+
+	--font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	--font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+	--space-xs: 0.25rem;
+	--space-sm: 0.5rem;
+	--space-md: 1rem;
+	--space-lg: 2rem;
+	--space-xl: 4rem;
+
+	--text-base: 1rem;
+	--text-lg: 1.25rem;
+	--text-xl: 1.5rem;
+	--text-2xl: 2rem;
+
+	--measure: 38rem;
+}
+
+/* ---------- Dark palette ---------- */
+@media (prefers-color-scheme: dark) {
+	:root {
+		--color-bg: #1a1a1a;
+		--color-fg: #e8e8e8;
+		--color-muted: #aaa;
+		--color-accent: #5fb3b3;
+		--color-rule: #333;
+	}
+}
+
+/* ---------- Reset (minimal) ---------- */
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+body {
+	margin: 0;
+}
+img, svg {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+/* ---------- Base typography (mobile-first) ---------- */
+html {
+	font-family: var(--font-sans);
+	font-size: 100%;
+	line-height: 1.55;
+	color: var(--color-fg);
+	background: var(--color-bg);
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	font-size: var(--text-base);
+}
+
+h1, h2, h3, h4 {
+	line-height: 1.2;
+	margin: var(--space-lg) 0 var(--space-md);
+}
+h1 { font-size: var(--text-2xl); }
+h2 { font-size: var(--text-xl); }
+h3 { font-size: var(--text-lg); }
+
+p, ul, ol {
+	margin: 0 0 var(--space-md);
+}
+
+a {
+	color: var(--color-accent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 2px;
+}
+a:hover, a:focus-visible {
+	text-decoration-thickness: 2px;
+}
+
+hr {
+	border: 0;
+	border-top: 1px solid var(--color-rule);
+	margin: var(--space-lg) 0;
+}
+
+code, pre {
+	font-family: var(--font-mono);
+	font-size: 0.95em;
+}
+
+/* ---------- Layout primitives ---------- */
+.site-header,
+.site-nav,
+main,
+.site-footer {
+	max-width: var(--measure);
+	margin-inline: auto;
+	padding-inline: var(--space-md);
+}
+
+main {
+	padding-block: var(--space-lg);
+}
+
+/* ---------- Components ---------- */
+.skip-link {
+	position: absolute;
+	left: -9999px;
+	top: 0;
+	padding: var(--space-sm) var(--space-md);
+	background: var(--color-fg);
+	color: var(--color-bg);
+	z-index: 100;
+}
+.skip-link:focus {
+	left: 0;
+}
+
+.site-header {
+	padding-block: var(--space-md);
+}
+.site-brand {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-sm);
+	color: var(--color-fg);
+	text-decoration: none;
+}
+.site-logo {
+	width: 2.5rem;
+	height: 2.5rem;
+}
+.site-title {
+	font-weight: 600;
+	font-size: var(--text-lg);
+}
+
+.site-nav ul {
+	list-style: none;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-md);
+	border-bottom: 1px solid var(--color-rule);
+	padding-block-end: var(--space-sm);
+}
+.site-nav a[aria-current="page"] {
+	font-weight: 600;
+	text-decoration: underline;
+}
+
+.site-footer {
+	padding-block: var(--space-lg);
+	border-top: 1px solid var(--color-rule);
+	margin-top: var(--space-xl);
+	color: var(--color-muted);
+}
+.site-flag {
+	margin: 0;
+}
+
+:focus-visible {
+	outline: 2px solid var(--color-accent);
+	outline-offset: 2px;
+}
+
+/* ---------- Tablet scale-up ---------- */
+@media (min-width: 768px) {
+	body {
+		font-size: 1.0625rem;
+	}
+	main {
+		padding-block: var(--space-xl);
+	}
+}
+
+/* ---------- Desktop scale-up ---------- */
+@media (min-width: 1024px) {
+	body {
+		font-size: 1.125rem;
+	}
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		animation-duration: 0.001ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.001ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* ---------- Print ---------- */
+@media print {
+	.site-header,
+	.site-nav,
+	.site-footer,
+	.skip-link {
+		display: none;
+	}
+	html, body {
+		background: #fff;
+		color: #000;
+	}
+	a {
+		color: inherit;
+		text-decoration: underline;
+	}
+	main {
+		max-width: none;
+		padding: 0;
+	}
+}

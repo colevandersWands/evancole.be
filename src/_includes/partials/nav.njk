@@ -1,0 +1,9 @@
+<nav class="site-nav" aria-label="Primary">
+	<ul>
+		<li><a href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>Home</a></li>
+		<li><a href="/work/" {% if page.url == "/work/" %}aria-current="page"{% endif %}>Work</a></li>
+		<li><a href="/research/" {% if page.url == "/research/" %}aria-current="page"{% endif %}>Research</a></li>
+		<li><a href="/vision/" {% if page.url == "/vision/" %}aria-current="page"{% endif %}>Vision</a></li>
+		<li><a href="/huh/" {% if page.url == "/huh/" %}aria-current="page"{% endif %}>?</a></li>
+	</ul>
+</nav>
