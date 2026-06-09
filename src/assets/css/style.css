@@ -93,6 +93,47 @@ code, pre {
 	font-size: 0.95em;
 }
 
+/* ---------- Syntax highlighting (Prism, server-side) ---------- */
+:root {
+	--prism-bg:      #f4f2ee;
+	--prism-fg:      #1b1a17;
+	--prism-comment: #7a7567;
+	--prism-keyword: #0a6e6e;
+	--prism-string:  #7a3000;
+	--prism-number:  #8b5000;
+	--prism-fn:      #1a4a8a;
+	--prism-punct:   #555;
+}
+@media (prefers-color-scheme: dark) {
+	:root {
+		--prism-bg:      #1e1c20;
+		--prism-fg:      #e4e1d8;
+		--prism-comment: #7a7567;
+		--prism-keyword: #5fb3b3;
+		--prism-string:  #d4956a;
+		--prism-number:  #c8a060;
+		--prism-fn:      #89aadc;
+		--prism-punct:   #aaa;
+	}
+}
+pre[class*="language-"] {
+	background: var(--prism-bg);
+	color: var(--prism-fg);
+	padding: var(--space-md);
+	overflow-x: auto;
+	border-radius: 3px;
+	border: 1px solid var(--color-rule);
+}
+code[class*="language-"] { background: none; }
+.token.comment, .token.prolog, .token.doctype, .token.cdata { color: var(--prism-comment); font-style: italic; }
+.token.keyword, .token.operator, .token.boolean { color: var(--prism-keyword); }
+.token.string, .token.attr-value, .token.char { color: var(--prism-string); }
+.token.number { color: var(--prism-number); }
+.token.function, .token.class-name { color: var(--prism-fn); }
+.token.punctuation { color: var(--prism-punct); }
+.token.tag, .token.builtin { color: var(--prism-keyword); }
+.token.property, .token.constant, .token.symbol { color: var(--prism-fg); }
+
 /* ---------- Layout primitives ---------- */
 .site-header,
 .site-nav,
