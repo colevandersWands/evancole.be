@@ -15,17 +15,21 @@ I'm curious how we can translate research in computing education to open tools, 
 
 ---
 
-## [Open Education](/open-education/)
+## Open Education
 
 AI can now write and explain code, but people still need to understand and maintain this code. To adapt, programming education must center code comprehension, discussion, and review instead of code writing. Research finds this is also the most effective way to learn programming, with or without access to AI.
 
 If we want programming education to stay relevant and open doors to opportunity, we need a new open philosophy of programming education that centers comprehension-first learning, peer-led study, easy content authoring, and offline study.
 
+→ [open education](/open-education/)
+
 ---
 
-## [Research](/research/)
+## Research
 
 I create methods and tools for research translation in computing education, helping promising advances in research reach learners and educators everywhere. My specialty is translating findings and prototypes from CER into classroom-ready prototypes for adult technical education.
+
+→ [research](/research/)
 
 ---
 
@@ -64,4 +68,4 @@ I recently discovered [coem-lang](https://www.coem-lang.org/) and [Dwitter](http
 
 ---
 
-# [?](/huh/)
+→ [?](/huh/)
