@@ -51,6 +51,17 @@ Before these, I ran my own classes for 3 years.
 
 ---
 
+## Tutoring
+
+I work with learners at any stage — first contact with programming, building on
+an existing foundation, integrating code into a current profession, or
+approaching data science with more rigour. Sessions are 1:1 and adapt to where
+you are: the goal is comprehension and practice, not just output.
+
+→ [tutoring@evancole.be](mailto:tutoring@evancole.be)
+
+---
+
 ## Fun
 
 <!-- prettier-ignore -->
