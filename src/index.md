@@ -21,6 +21,8 @@ AI can now write and explain code, but people still need to understand and maint
 
 If we want programming education to stay relevant and open doors to opportunity, we need a new open philosophy of programming education that centers comprehension-first learning, peer-led study, easy content authoring, and offline study.
 
+Currently focused on [Welcome to Frogramming](https://github.com/codeschoolinabox/spiralearn/tree/main/spiralearn/welcome-to-frogramming), [Study Lenses component](https://github.com/codeschoolinabox/spiralearn/tree/main/src/lib/study-lenses), and the [Just Enough JavaScript language level](https://github.com/codeschoolinabox/spiralearn/tree/main/src/lib/study-lenses/embody/language-levels/just-enough-javascript).
+
 → [open education](/open-education/)
 
 ---
