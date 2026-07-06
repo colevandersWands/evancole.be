@@ -33,6 +33,8 @@ I create methods and tools for research translation in computing education, help
 
 → [research](/research/)
 
+_(or <a href="https://evancole.be/notes" target="_blank" rel="noopener">wade through my notes</a>)_
+
 ---
 
 ## Work

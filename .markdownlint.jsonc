@@ -1,0 +1,8 @@
+{
+  // MD033 (no-inline-html) is relaxed to permit only <a> tags. Markdown links
+  // can't set target="_blank"/rel, so new-tab links require a raw HTML anchor.
+  // Other inline HTML stays flagged.
+  "MD033": {
+    "allowed_elements": ["a"]
+  }
+}
